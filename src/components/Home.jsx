@@ -21,9 +21,9 @@ const achievements = [
     date: "Aug '26",
   },
   {
-    title: "1st Runner Up · IIM Calcutta",
+    title: "National 1st Runner Up · IIM Calcutta",
     detail:
-      "National Data Analytics Case Competition — Resilient Portfolio Risk Design",
+      "Data Analytics Case Competition — Resilient Portfolio Risk Design",
     date: "Dec '25",
   },
   {
